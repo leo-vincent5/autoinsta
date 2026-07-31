@@ -1,0 +1,16 @@
+.confirm-icon.archive {
+  color: #9be2b1;
+  background: #183021;
+  border-color: #376b47;
+}
+
+.confirm-actions .archive-action {
+  color: #fff;
+  background: #34784a;
+  border-color: #469a60;
+}
+
+.post-actions .archive-post {
+  color: #9edcaf;
+  border-color: #386348;
+}

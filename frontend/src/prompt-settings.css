@@ -1,0 +1,86 @@
+.prompt-settings {
+  margin: 0 0 18px;
+  overflow: hidden;
+  background: #141418;
+  border: 1px solid #28282e;
+  border-radius: 16px;
+}
+
+.prompt-settings.open {
+  border-color: #493052;
+}
+
+.prompt-heading {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  color: #ececf1;
+  background: transparent;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.prompt-heading span:first-child {
+  display: grid;
+  gap: 5px;
+}
+
+.prompt-heading small {
+  color: #b266e5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.prompt-heading b {
+  font: 600 15px Manrope;
+}
+
+.prompt-action {
+  padding: 7px 11px;
+  color: #d5a9ef;
+  background: #271b2e;
+  border: 1px solid #4e3159;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.prompt-editor {
+  padding: 0 20px 20px;
+  border-top: 1px solid #28282e;
+}
+
+.prompt-editor p {
+  color: #858590;
+  font-size: 12px;
+}
+
+.prompt-editor textarea {
+  min-height: 180px;
+  line-height: 1.55;
+}
+
+.prompt-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.prompt-footer small {
+  color: #666;
+}
+
+.prompt-footer button {
+  padding: 10px 14px;
+  color: white;
+  background: linear-gradient(100deg, #d85f68, #a84ed1);
+  border: 0;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}

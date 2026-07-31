@@ -1,0 +1,10 @@
+.post-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.post-actions .delete-post {
+  color: #ff9c9c;
+  border-color: #63363a;
+}

@@ -1,0 +1,21 @@
+nav button {
+  padding: 12px 14px;
+  color: #8d8d98;
+  background: transparent;
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+}
+
+nav button.active {
+  color: white;
+  background: #202026;
+}
+
+nav button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
